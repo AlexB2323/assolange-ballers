@@ -1,0 +1,15 @@
+ASSOLANGE BALLERS V12 — COPIAR RANKING PARA WHATSAPP (ADMIN)
+
+1. Atualize app.js, index.html e style.css na RAIZ do seu GitHub Pages.
+2. Não substitua firebase.js ou firestore.rules, nem altere seu banco de dados.
+3. Acesse Elenco > Acessar como administrador e entre com sua conta administrativa.
+4. Na aba Estatísticas escolha Totais, Médias ou Hoje.
+5. Clique em "Copiar ranking ... para WhatsApp" e cole no WhatsApp.
+
+O botão é exibido somente para a conta com admin:true em roles/UID.
+A cópia respeita o modo selecionado, inclui pontos, assistências e rebotes
+em ordem decrescente e mantém o recorte do dia no fuso de Fortaleza.
+Sem partidas finalizadas no período, o botão fica desabilitado.
+Caso o navegador bloqueie a área de transferência, o texto é apresentado
+para seleção e cópia manual. O app não envia mensagens automaticamente.
+Dados já salvos no Firebase não são alterados.

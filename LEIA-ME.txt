@@ -1,0 +1,88 @@
+ASSOLANGE BALLERS V12 — RANKINGS COPIÁVEIS PARA WHATSAPP (ADMIN)
+================================================================
+
+- Use a aba Estatísticas e alterne entre Totais, Médias e Hoje.
+- Ao entrar com a conta administrativa, aparece o botão para copiar o ranking
+  selecionado. O texto contém pontos, assistências e rebotes em ordem
+  decrescente, com a mesma base de dados da interface.
+- No modo Hoje, o texto inclui tanto os totais de cada atleta quanto as
+  médias das partidas finalizadas hoje no fuso de Fortaleza.
+- O botão fica oculto para visitantes e mesários. Para aparecer, faça login
+  com a conta administrativa: Elenco > Acessar como administrador.
+- Copie e cole no WhatsApp; o aplicativo NÃO envia mensagens por conta própria.
+- Não altere o Firebase: firestore.rules, firebase.js, contas, dados e partidas
+  existentes permanecem iguais à V11.
+
+ATUALIZAÇÃO NO GITHUB PAGES
+1. Faça backup do repositório se desejar.
+2. Faça upload dos arquivos app.js, style.css e index.html da V12, na raiz.
+3. Confirme o commit, aguarde a publicação e atualize a página.
+4. Não envie a pasta V12 inteira como subpasta: index.html deve estar na raiz.
+
+DETALHES DA V11 HERDADOS
+- Sorteio equilibrado 4x4, sem limite de candidatos marcados.
+- Time A fixo com 4 titulares e sorteio do Time B.
+- Rankings Totais, Médias e Hoje.
+- Placar, fotos, jogadores e histórico preservados.
+
+---
+DOCUMENTAÇÃO DA VERSÃO ANTERIOR
+
+ASSOLANGE BALLERS V10 — SORTEIO COM TIME A FIXO
+================================================
+
+NOVIDADE
+- Dois modos na tela Montar Partida:
+    1) Normal 4×4: funciona como na V9 (máximo 8 selecionados).
+    2) Time A fixo: escolha 4 titulares com o botão A de cada jogador;
+       use ✓ para marcar todos os candidatos que quiser para o Time B.
+- No modo fixo, é possível marcar 4, 10, 20, 30 ou mais candidatos,
+  sem limite artificial de inscritos. O sistema sorteia EXATAMENTE 4
+  para o Time B e mantém os 4 do Time A sem alteração.
+- O sorteio procura equilibrar a força dos times a partir das médias reais
+  de pontos, assistências e rebotes das partidas finalizadas. Novatos
+  recebem uma força média estimada para não serem prejudicados.
+- Pode clicar em "Sortear 4 para o Time B" várias vezes para tentar
+  outras combinações. Quem não foi sorteado continua como candidato.
+- A seleção é feita na mesma lista de jogadores em ordem alfabética.
+- Os botões B continuam disponíveis para ajustes manuais.
+
+COMO USAR O NOVO MODO
+1. Acesse a quadra e entre como mesário ou administrador.
+2. Em Montar Partida, selecione "Time A fixo".
+3. Escolha exatamente 4 jogadores pelo botão A nas linhas do elenco.
+4. Marque com ✓ os candidatos ao Time B (mínimo 4, sem limite máximo).
+   Use "Marcar todos os candidatos" se quiser colocar todo o restante.
+5. Clique "Sortear 4 para o Time B". Você verá um Time A fixo e
+   um Time B com os quatro sorteados. Pode sortear novamente.
+6. Clique "Iniciar partida" e registre as estatísticas normalmente.
+
+IMPORTANTE
+- O Time A permanece igual durante os sorteios repetidos dessa montagem.
+- O modo fixo não é uma escalação permanente entre partidas diferentes.
+- O limite de até quatro por time se aplica ao sorteio automático; a
+  escalação manual continua como antes fora do modo fixo.
+- Ao voltar ao modo normal, a lista de participantes é reduzida aos oito
+  primeiros que estiverem marcados, respeitando o limite da V9.
+- Nenhum registro do Firebase é apagado nem migrado. Não altere
+  firebase.js, firestore.rules, contas, papéis ou banco de dados.
+
+ATUALIZAR O GITHUB PAGES
+1. Faça backup dos arquivos atualmente publicados.
+2. Abra https://github.com/AlexB2323/assolange-ballers
+3. Use Add file > Upload files na RAIZ do repositório.
+4. Substitua index.html, app.js e style.css pelos arquivos deste ZIP.
+5. Clique em Commit changes e aguarde a publicação do GitHub Pages.
+6. Recarregue o site no computador/celular. O index.html da V10 referencia
+   app.js?v=10 e style.css?v=10 para reduzir problemas de cache.
+
+TESTES
+- Checagem sintática do app.js.
+- Navegador isolado em resolução mobile, com Firebase simulado.
+- 4 integrantes fixos; 31 candidatos simultaneamente; 5 novos sorteios;
+  ambos os times com 4 jogadores, sem repetição entre times.
+- Troca para o modo normal preservando seu limite de 8 participantes.
+- Não houve teste com as credenciais reais do seu Firebase.
+
+
+Atualização V11: confira ATUALIZAR.txt.
